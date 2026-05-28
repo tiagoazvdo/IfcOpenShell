@@ -272,7 +272,7 @@ class ExtendProfile(bpy.types.Operator, tool.Ifc.Operator):
     bl_label = "Extend Profile"
     bl_options = {"REGISTER", "UNDO"}
     join_type: bpy.props.EnumProperty(  # pyright: ignore[reportRedeclaration]
-        items=[("-", "Unjoin", ""), ("L", "L", ""), ("V", "V", ""), ("T", "T", "")],
+        items=[("-", "Unjoin", ""), ("L", "L", ""), ("V", "V", ""), ("T", "T", ""), ("E", "Extend to Cursor", "")],
         default="-",
     )
 
